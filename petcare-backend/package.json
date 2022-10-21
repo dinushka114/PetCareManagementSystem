@@ -4,8 +4,8 @@
   "description": "Pet Care Management System",
   "main": "server.js",
   "scripts": {
-    "start": "nodemon server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && nodemon server.js",
+    "dev": "node init && nodemon server.js"
   },
   "keywords": [],
   "author": "",
